@@ -4,7 +4,7 @@ You'll need a working docker installation, a copy of the Pillar source code and 
 
 # Running Cassandra
 
-Docker Hub publishes official images for Cassandra. Running a particular version is quite simple.
+[Docker Hub publishes official images for Cassandra][cassandra-repo]. Running a particular version is quite simple.
 
     % docker run --name cassandra-2.2 -p 9042:9042 -d cassandra:2.2
 
@@ -17,3 +17,5 @@ If you're running your containers on a different host than your Pillar tests the
 Do it like this:
 
     % sbt test
+
+[cassandra-repo]: https://hub.docker.com/r/_/cassandra/
